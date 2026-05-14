@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<title>10-Emerald Gallery</title>
+
+<style>
+.card-body-custom {padding: 18px;}
+.card-custom {background-color: rgba(39, 21, 57, 0.8); border-radius: 15px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.4); transition: transform 0.3s;}
+.card-custom:hover {transform: scale(1.03);}
+.card-custom img {width: 100%; height: 220px; object-fit: cover;}
+.card-text {font-size: 18px; color: white;}
+.card-title {font-size: 28px; font-weight: bold; color: #eb7abc; margin-bottom: 10px;}
+.container-custom {padding: 40px;}
+.footer {margin-top: 50px; background-color: rgb(48, 24, 29, .80); padding: 15px; text-align: center; color: white; font-weight: bold;}
+.gallery-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px;}
+.page-title {text-align: center; font-size: 50px; font-weight: bold; margin-bottom: 40px; color: white; text-shadow: 2px 2px 5px black;}
+body {background-image: url('bg.jpg'); background-repeat: no-repeat; background-size: cover; background-attachment: fixed; min-height: 100vh; margin: 0; font-family: Arial, sans-serif;}
+nav.navbar {background-color: rgb(48, 24, 29, .80); padding: 0.5rem 1rem;}
+nav.navbar .navbar-brand {color: rgb(255, 255, 255); font-weight: bold; font-size: 1.5rem;}
+nav.navbar .btn {border-radius: 8px; background-color: rgb(244,168,168); color: rgb(105, 56, 66); font-weight: bold; margin-left: 0.25rem;}
+nav.navbar .btn:hover {background-color: rgb(241, 209, 209); color: rgb(48, 24, 29);}
+</style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg">
+ <div class="container-fluid">
+  <a class="navbar-brand" href="#">10-Emerald Directory</a>
+ <div class="d-flex">
+  <a href="index.html" class="btn btn-light me-2">Student Introduction</a>
+  <a href="tracker.html" class="btn btn-light">Student Attendance Tracker</a>
+ </div>
+ </div>
+</nav>
+
+<div class="container-custom">
+<h1 class="page-title">Highlights of the Year</h1>
+
+<div class="gallery-grid">
+
+<div class="card-custom">
+<img src="xmas.png">
+<div class="card-body-custom">
+<div class="card-title">Christmas Party</div>
+<div class="card-text">12/18/2025</div>
+</div>
+</div>
+
+<div class="card-custom">
+<img src="fair.jpg">
+<div class="card-body-custom">
+<div class="card-title">Food Fair & Minimart</div>
+<div class="card-text">12/05/2025</div>
+</div>
+</div>
+
+<div class="card-custom">
+<img src="jco.jpg">
+<div class="card-body-custom">
+<div class="card-title">Joint Camp Out</div>
+<div class="card-text">01/20-21/2026</div>
+</div>
+</div>
+
+<div class="card-custom">
+<img src="pc.jpg">
+<div class="card-body-custom">
+<div class="card-title">Peace Congress</div>
+<div class="card-text">03/24/2026</div>
+</div>
+</div>
+
+<div class="card-custom">
+<img src="intrams.jpeg">
+<div class="card-body-custom">
+<div class="card-title">Intramurals</div>
+<div class="card-text">03/24-26/2026</div>
+</div>
+</div>
+
+<div class="card-custom">
+<img src="grad.png">
+<div class="card-body-custom">
+<div class="card-title">CAT Graduation</div>
+<div class="card-text">04/20/2026</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="footer">
+Forever in my core memories. OBSA 10-Emerald '25-'26, signing off
+</div>
+
+</body>
+</html>
